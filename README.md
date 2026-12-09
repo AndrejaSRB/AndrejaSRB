@@ -1,37 +1,44 @@
-## Andreja Kojadinovic
+# Andreja Kojadinovic
 
-Senior Frontend Engineer with 8+ years of experience, specializing in high-performance trading systems, real-time WebSocket architectures, and multi-DEX execution across Web3 and DeFi.
+Senior Frontend Engineer with 8+ years of experience, including 5+ years working on Web3 products. Most of my work has been around React, TypeScript, trading applications, blockchain integrations, and frontend architecture across EVM, Solana, and Sui.
 
----
+### ⚙️ What I Work With
 
-### ⚙️ What I build
-
-- Real-time trading terminals (order books, execution, positions)
-- WebSocket-driven data pipelines with sub-second updates
-- Multi-DEX trading systems across HyperLiquid, Solana, and EVM
-- Web3 execution flows including swaps, bridging, wallet interactions, and smart contract integrations across EVM and Solana
-
----
+- React, Next.js, TypeScript, and React Native
+- Trading interfaces, order books, positions, and execution flows
+- WebSockets and real-time market data
+- Multi-DEX integrations across HyperLiquid, Solana, and EVM
+- Wallet integrations, swaps, bridging, and smart contracts
+- SDK development and developer tooling
 
 ### 🚀 Featured Work
 
-- [defi-terminal](https://github.com/AndrejaSRB/defi-terminal)  
-  High-performance trading terminal for decentralized exchanges.
+**HyperSignals | Production Experience**
 
-- [multi-dex-trading-system](https://github.com/AndrejaSRB/multi-dex-trading-system)  
-  Real-time trading system architecture: WebSocket pipelines, reconnect reconciliation, multi-DEX execution, and protocol-agnostic adapter design.
+Worked as the frontend lead on HyperSignals, a self-custodial copy-trading and trading platform that processed over $600M in trading volume and reached 1,000+ active traders.
 
----
+- Built the platform frontend from scratch.
+- Implemented real-time trading interfaces using WebSockets and TradingView.
+- Integrated HyperLiquid, Pacifica, and Extended.
+- Led frontend development across web and mobile.
+
+*The codebase is owned by the company and is not publicly available.*
+
+**[DeFi Terminal](https://github.com/AndrejaSRB/defi-terminal)**
+
+Personal project focused on manual trading across decentralized exchanges. Built with a modular architecture that separates exchange-specific logic from shared trading components and execution flows.
+
+**[Multi-DEX Trading System](https://github.com/AndrejaSRB/multi-dex-trading-system)**
+
+A technical project exploring multi-DEX architecture, WebSocket connections, market data handling, order execution, and exchange-specific adapters.
+
+**[Morse CMS](https://www.morsecms.xyz/)**
+
+Open-source CMS protocol built on Sui and Walrus. Contributed to Move smart contracts and developed the TypeScript SDK, CLI, and React uploader.
 
 ### 🧠 Background
 
-Built HyperSignals, a self-custodial copy trading and manual trading platform that has handled over $500M in volume, with real-time execution, multi-DEX integration, and WebSocket-driven architecture.
-
-Worked across broader Web3 product flows on EVM and Solana, including swaps, bridging, wallet-based transaction handling, and smart contract interactions.
-
-Also led frontend development across web and mobile, mentored junior developers, and helped define architecture and engineering standards in small teams.
-
----
+I've worked on products ranging from SaaS applications and mobile apps to DeFi platforms and trading systems. I've also led frontend teams, mentored developers, worked on architecture decisions, and maintained shared components and internal packages.
 
 ### 📬 Contact
 
